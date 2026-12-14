@@ -33,5 +33,7 @@ Keluaran berada di `output_tugas_blok/`.
 - `02_streaming.py`: bagian C.
 - `03_ml.py`: bagian D.
 - `04_insights.py`: bagian E.
-- `buat_laporan.py`: PDF 8 halaman.
-- `buat_docs.py`: versi Word `.docx` yang dapat diedit.
+- `buat_laporan.py`: PDF 10 halaman dengan tangkapan layar.
+- `buat_docs.py`: versi Word `.docx` dengan tangkapan layar.
+- `buat_laporan_gambar.py`: generator bersama PDF/DOCX.
+- `01_skema_null_size.png` sampai `06_insights.png`: bukti eksekusi.

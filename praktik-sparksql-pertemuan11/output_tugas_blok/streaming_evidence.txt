@@ -1,10 +1,10 @@
 
 === BATCH 0 ===
-{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-A', 'rerata_suhu': 16.54, 'jumlah': 168}
-{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-B', 'rerata_suhu': 22.49, 'jumlah': 168}
-{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-C', 'rerata_suhu': 23.29, 'jumlah': 168}
-{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-D', 'rerata_suhu': 23.35, 'jumlah': 168}
-{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-E', 'rerata_suhu': 23.48, 'jumlah': 168}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-A', 'rerata_suhu': 15.51, 'jumlah': 144}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-B', 'rerata_suhu': 22.47, 'jumlah': 144}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-C', 'rerata_suhu': 23.29, 'jumlah': 144}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-D', 'rerata_suhu': 23.36, 'jumlah': 144}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 0), end=datetime.datetime(2026, 9, 1, 0, 10)), 'lokasi': 'GH-E', 'rerata_suhu': 23.49, 'jumlah': 144}
 
 === BATCH 1 ===
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 10), end=datetime.datetime(2026, 9, 1, 0, 20)), 'lokasi': 'GH-A', 'rerata_suhu': 18.36, 'jumlah': 240}
@@ -12,9 +12,15 @@
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 10), end=datetime.datetime(2026, 9, 1, 0, 20)), 'lokasi': 'GH-C', 'rerata_suhu': 18.98, 'jumlah': 240}
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 10), end=datetime.datetime(2026, 9, 1, 0, 20)), 'lokasi': 'GH-D', 'rerata_suhu': 19.11, 'jumlah': 240}
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 10), end=datetime.datetime(2026, 9, 1, 0, 20)), 'lokasi': 'GH-E', 'rerata_suhu': 23.5, 'jumlah': 240}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-A', 'rerata_suhu': 22.65, 'jumlah': 168}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-B', 'rerata_suhu': 16.31, 'jumlah': 168}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-C', 'rerata_suhu': 17.18, 'jumlah': 168}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-D', 'rerata_suhu': 23.32, 'jumlah': 168}
+{'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-E', 'rerata_suhu': 11.31, 'jumlah': 168}
+
+=== BATCH 2 ===
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-A', 'rerata_suhu': 18.4, 'jumlah': 240}
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-B', 'rerata_suhu': 18.17, 'jumlah': 240}
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-C', 'rerata_suhu': 19.01, 'jumlah': 240}
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-D', 'rerata_suhu': 23.32, 'jumlah': 240}
 {'window': Row(start=datetime.datetime(2026, 9, 1, 0, 20), end=datetime.datetime(2026, 9, 1, 0, 30)), 'lokasi': 'GH-E', 'rerata_suhu': 14.96, 'jumlah': 240}
-

@@ -10,7 +10,7 @@ Repositori pengerjaan tugas blok Spark untuk:
 
 - `praktik-sparksql-pertemuan11/tugas_blok/`: kode bagian A sampai E.
 - `praktik-sparksql-pertemuan11/output_tugas_blok/`: metrik, bukti streaming,
-  dan PDF.
+  PDF, DOCX, dan tangkapan layar.
 - `praktik-sparksql-pertemuan11/data/sensor.csv`: dataset sensor dengan seed
   NIM.
 
@@ -34,3 +34,5 @@ Laporan akhir berada di:
 Versi Word yang dapat diedit:
 
 `praktik-sparksql-pertemuan11/output_tugas_blok/P11-13_124203011_Achmad_Ayubi_Fario.docx`
+
+Tangkapan layar disimpan di `praktik-sparksql-pertemuan11/tugas_blok/`.
