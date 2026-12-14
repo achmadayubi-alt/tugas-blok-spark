@@ -1,0 +1,40 @@
+{
+  "findings": [
+    {
+      "temuan": "Lokasi terpanas",
+      "angka": "GH-E rerata 26.35 C"
+    },
+    {
+      "temuan": "Lokasi paling tidak stabil",
+      "angka": "GH-E simpangan 3.52 C"
+    },
+    {
+      "temuan": "Kompresi Parquet",
+      "angka": "7.11x lebih kecil"
+    },
+    {
+      "temuan": "Byte dibaca",
+      "angka": "CSV 9,094,802 vs Parquet 86,200"
+    },
+    {
+      "temuan": "Regresi vs baseline",
+      "angka": "RMSE model 0.557 vs baseline 3.645"
+    }
+  ],
+  "actions": [
+    {
+      "saran": "Prioritaskan inspeksi lokasi paling tidak stabil.",
+      "ukur": "simpangan suhu dan jumlah alarm per jam setelah intervensi"
+    },
+    {
+      "saran": "Simpan data olahan sebagai Parquet dan baca hanya kolom diperlukan.",
+      "ukur": "byte dibaca dan waktu kueri per 100 ribu baris"
+    }
+  ],
+  "boundaries": "Data sintetis satu hari, lima lokasi, dan 20 sensor. Tidak dapat menyimpulkan sebab fisik, kerusakan perangkat, atau efektivitas operasional di greenhouse nyata.",
+  "comparison": {
+    "RDD_vs_DataFrame": "Skrip Pertemuan 10 membandingkan 6 operasi RDD dan 3 operasi DataFrame.",
+    "MapReduce_Hive": "Artefak pertemuan 5/6 tidak tersedia di workspace; angka waktu tidak dapat diverifikasi.",
+    "Spark_SQL": "API vs SQL identik: True"
+  }
+}

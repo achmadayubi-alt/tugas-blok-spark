@@ -1,0 +1,26 @@
+{
+  "train_start": "2026-09-01 00:00:00",
+  "train_end_exclusive": "2026-09-01 19:11:52",
+  "test_start": "2026-09-01 19:11:52",
+  "test_end": "2026-09-01 23:59:50",
+  "train_rows": 137535,
+  "test_rows": 34390,
+  "mean_train": 26.61843676155119,
+  "model": {
+    "rmse": 0.5574863488534645,
+    "mae": 0.44862135622259763,
+    "r2": 0.36292028439622215
+  },
+  "baseline": {
+    "rmse": 3.6454641848273437,
+    "mae": 3.577928474258482
+  },
+  "features": [
+    "jam",
+    "hari",
+    "kelembapan",
+    "cahaya",
+    "kelembapan_tanah",
+    "lokasi (one-hot)"
+  ]
+}

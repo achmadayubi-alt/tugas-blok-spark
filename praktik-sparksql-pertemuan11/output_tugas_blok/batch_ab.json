@@ -1,0 +1,248 @@
+{
+  "identity": {
+    "name": "Achmad Ayubi Fario",
+    "nim": "124203011"
+  },
+  "rows": 171925,
+  "null_counts": {
+    "waktu": 0,
+    "id_sensor": 0,
+    "lokasi": 0,
+    "suhu": 517,
+    "kelembapan": 0,
+    "cahaya": 0,
+    "kelembapan_tanah": 0
+  },
+  "csv_bytes": 9014563,
+  "parquet_bytes": 1267590,
+  "csv_input_bytes": 9094802,
+  "parquet_input_bytes": 86200,
+  "api_sql_identical": true,
+  "stage_count": 3,
+  "q1": [
+    {
+      "lokasi": "GH-E",
+      "rerata_suhu": 26.35,
+      "simpangan_suhu": 3.52,
+      "jumlah": 34371
+    },
+    {
+      "lokasi": "GH-D",
+      "rerata_suhu": 26.21,
+      "simpangan_suhu": 3.5,
+      "jumlah": 34391
+    },
+    {
+      "lokasi": "GH-C",
+      "rerata_suhu": 26.13,
+      "simpangan_suhu": 3.52,
+      "jumlah": 34388
+    },
+    {
+      "lokasi": "GH-A",
+      "rerata_suhu": 25.51,
+      "simpangan_suhu": 3.52,
+      "jumlah": 34379
+    },
+    {
+      "lokasi": "GH-B",
+      "rerata_suhu": 25.32,
+      "simpangan_suhu": 3.51,
+      "jumlah": 34396
+    }
+  ],
+  "q2": [
+    {
+      "lokasi": "GH-A",
+      "jam": 0,
+      "rerata_suhu": 22.65
+    },
+    {
+      "lokasi": "GH-A",
+      "jam": 6,
+      "rerata_suhu": 23.81
+    },
+    {
+      "lokasi": "GH-A",
+      "jam": 12,
+      "rerata_suhu": 31.53
+    },
+    {
+      "lokasi": "GH-A",
+      "jam": 18,
+      "rerata_suhu": 22.64
+    },
+    {
+      "lokasi": "GH-B",
+      "jam": 0,
+      "rerata_suhu": 22.46
+    },
+    {
+      "lokasi": "GH-B",
+      "jam": 6,
+      "rerata_suhu": 23.6
+    },
+    {
+      "lokasi": "GH-B",
+      "jam": 12,
+      "rerata_suhu": 31.35
+    },
+    {
+      "lokasi": "GH-B",
+      "jam": 18,
+      "rerata_suhu": 22.46
+    },
+    {
+      "lokasi": "GH-C",
+      "jam": 0,
+      "rerata_suhu": 23.26
+    },
+    {
+      "lokasi": "GH-C",
+      "jam": 6,
+      "rerata_suhu": 24.41
+    },
+    {
+      "lokasi": "GH-C",
+      "jam": 12,
+      "rerata_suhu": 32.17
+    },
+    {
+      "lokasi": "GH-C",
+      "jam": 18,
+      "rerata_suhu": 23.28
+    },
+    {
+      "lokasi": "GH-D",
+      "jam": 0,
+      "rerata_suhu": 23.34
+    },
+    {
+      "lokasi": "GH-D",
+      "jam": 6,
+      "rerata_suhu": 24.49
+    },
+    {
+      "lokasi": "GH-D",
+      "jam": 12,
+      "rerata_suhu": 32.22
+    },
+    {
+      "lokasi": "GH-D",
+      "jam": 18,
+      "rerata_suhu": 23.35
+    },
+    {
+      "lokasi": "GH-E",
+      "jam": 0,
+      "rerata_suhu": 23.5
+    },
+    {
+      "lokasi": "GH-E",
+      "jam": 6,
+      "rerata_suhu": 24.63
+    },
+    {
+      "lokasi": "GH-E",
+      "jam": 12,
+      "rerata_suhu": 32.38
+    },
+    {
+      "lokasi": "GH-E",
+      "jam": 18,
+      "rerata_suhu": 23.47
+    }
+  ],
+  "q3": [
+    {
+      "lokasi": "GH-A",
+      "jam": 12,
+      "rerata_suhu": 31.53,
+      "peringkat": 1
+    },
+    {
+      "lokasi": "GH-A",
+      "jam": 11,
+      "rerata_suhu": 31.53,
+      "peringkat": 2
+    },
+    {
+      "lokasi": "GH-A",
+      "jam": 10,
+      "rerata_suhu": 30.93,
+      "peringkat": 3
+    },
+    {
+      "lokasi": "GH-B",
+      "jam": 11,
+      "rerata_suhu": 31.36,
+      "peringkat": 1
+    },
+    {
+      "lokasi": "GH-B",
+      "jam": 12,
+      "rerata_suhu": 31.35,
+      "peringkat": 2
+    },
+    {
+      "lokasi": "GH-B",
+      "jam": 13,
+      "rerata_suhu": 30.77,
+      "peringkat": 3
+    },
+    {
+      "lokasi": "GH-C",
+      "jam": 11,
+      "rerata_suhu": 32.17,
+      "peringkat": 1
+    },
+    {
+      "lokasi": "GH-C",
+      "jam": 12,
+      "rerata_suhu": 32.17,
+      "peringkat": 2
+    },
+    {
+      "lokasi": "GH-C",
+      "jam": 10,
+      "rerata_suhu": 31.56,
+      "peringkat": 3
+    },
+    {
+      "lokasi": "GH-D",
+      "jam": 11,
+      "rerata_suhu": 32.24,
+      "peringkat": 1
+    },
+    {
+      "lokasi": "GH-D",
+      "jam": 12,
+      "rerata_suhu": 32.22,
+      "peringkat": 2
+    },
+    {
+      "lokasi": "GH-D",
+      "jam": 13,
+      "rerata_suhu": 31.65,
+      "peringkat": 3
+    },
+    {
+      "lokasi": "GH-E",
+      "jam": 11,
+      "rerata_suhu": 32.38,
+      "peringkat": 1
+    },
+    {
+      "lokasi": "GH-E",
+      "jam": 12,
+      "rerata_suhu": 32.38,
+      "peringkat": 2
+    },
+    {
+      "lokasi": "GH-E",
+      "jam": 13,
+      "rerata_suhu": 31.77,
+      "peringkat": 3
+    }
+  ]
+}

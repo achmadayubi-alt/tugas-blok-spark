@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+praktik-sparksql-pertemuan11/data/sensor_parquet_tugas/
+praktik-sparksql-pertemuan11/data/stream_input_tugas/
+praktik-sparksql-pertemuan11/data/stream_checkpoint_tugas/
