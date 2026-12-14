@@ -24,8 +24,13 @@ python tugas_blok/02_streaming.py
 python tugas_blok/03_ml.py
 python tugas_blok/04_insights.py
 python tugas_blok/buat_laporan.py
+python tugas_blok/buat_docs.py
 ```
 
 Laporan akhir berada di:
 
 `praktik-sparksql-pertemuan11/output_tugas_blok/P11-13_124203011_Achmad_Ayubi_Fario.pdf`
+
+Versi Word yang dapat diedit:
+
+`praktik-sparksql-pertemuan11/output_tugas_blok/P11-13_124203011_Achmad_Ayubi_Fario.docx`

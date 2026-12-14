@@ -22,6 +22,7 @@ python tugas_blok/02_streaming.py
 python tugas_blok/03_ml.py
 python tugas_blok/04_insights.py
 python tugas_blok/buat_laporan.py
+python tugas_blok/buat_docs.py
 ```
 
 Keluaran berada di `output_tugas_blok/`.
@@ -33,3 +34,4 @@ Keluaran berada di `output_tugas_blok/`.
 - `03_ml.py`: bagian D.
 - `04_insights.py`: bagian E.
 - `buat_laporan.py`: PDF 8 halaman.
+- `buat_docs.py`: versi Word `.docx` yang dapat diedit.
